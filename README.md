@@ -1,4 +1,4 @@
-# Simulador_Campeonato — JavaFX
+# SimuladorCampeonato — JavaFX
 
 Projeto de campeonato de futebol com Java 21 e JavaFX 21.
 
