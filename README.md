@@ -13,13 +13,14 @@ O objetivo é criar e gerenciar uma equipe, participar de competições, disputa
 
 ## 🏆 Sobre o projeto
 
-    O Simulador de Campeonato é um projeto desenvolvido para praticar conceitos de programação orientada a objetos, 
-    desenvolvimento de interfaces gráficas e organização de aplicações em Java.
+    O Simulador de Campeonato é um projeto desenvolvido para praticar conceitos de programação orientada a
+    objetos, desenvolvimento de interfaces gráficas e organização de aplicações em Java.
 
-    Durante a utilização, o jogador pode criar seu próprio time, gerenciar o elenco, realizar treinamentos e 
-    acompanhar o andamento de um campeonato por meio de um chaveamento visual.
+    Durante a utilização, o jogador pode criar seu próprio time, gerenciar o elenco, realizar treinamentos
+    e acompanhar o andamento de um campeonato por meio de um chaveamento visual.
 
-    As partidas são simuladas com placar, minutagem e narração, proporcionando uma experiência interativa ao longo da competição.
+    As partidas são simuladas com placar, minutagem e narração, proporcionando uma experiência 
+    interativa ao longo da competição.
 
 ## ✨ Funcionalidades
 
